@@ -1,0 +1,1336 @@
+/* Start Global Rules */
+:root{
+    --main-color: #d2ff3a;
+    --main-color-alt: #000000;
+}
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+ul{
+    list-style: none;
+}
+body {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    background-color: #000000;
+}
+a{
+    text-decoration: none;
+}
+/* End Global Rules */
+
+/* Start Header Styling */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000;
+    position: relative;
+}
+.logo a{
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ddd;
+    position: absolute;
+    left: 150px;
+    top: 15px;
+}
+.logo span{
+    color: greenyellow;
+}
+
+.nav-links ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 5px;
+    padding-left: 180px;
+}
+.close-icon{
+    display: none;
+}
+.nav-links ul li a{
+    padding: 10px;
+    color: #777;
+    transition: color 0.3s ease;
+}
+.nav-links ul li a:hover{
+    color: #fff;
+}
+.contact a{
+    position: absolute;
+    right: 150px;
+    top: 20px;
+    color: #000000;
+    background-color: #d2ff3a;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+.contact a:hover{
+    background-color: #bceb18;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(210, 255, 58, 0.3);
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+     .header{
+        position: relative;
+     }
+     .header .logo a{
+        position: absolute;
+        left: 30px;
+         top: 20px;
+         display: block;
+         z-index: 1003;
+     }
+    .nav-links{
+         position: fixed;
+         top: 0px;
+         left: 100%;
+         width: 100vw;
+         height: 90vh;
+         background-color: #000000;
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: flex-start;
+         padding-left: 45px;
+         transition: left 0.4s ease-in-out;
+         z-index: 1000;
+    }    
+    .nav-links.active {
+        left: 0;
+    }
+    .nav-links ul{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding-left: 0;
+        text-align: left;
+    }
+    .nav-links ul li a{
+        font-size: 1.6rem;
+        color: #dddddd;
+    }
+    .nav-links ul li a:hover{
+        color: #d2ff3a;
+    }
+    .menu-icon{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        font-size: 1.8rem;
+        color: #fff;
+        cursor: pointer;
+        z-index: 1001;
+    }
+    .close-icon{
+        display: none;
+        position: absolute;
+        top: 50px;
+        right: 30px;
+        font-size: 2.2rem;
+        color: #ffffff;
+        cursor: pointer;
+        z-index: 1002;
+    }
+    .nav-links.active ~ .menu-icon,
+    .header .nav-links.active .menu-icon{
+        display: none;
+    }
+    .nav-links.active .close-icon{
+        display: block;
+    }
+    .nav-links .contact{
+        position: static;
+        margin-top: 40px;
+        width: calc(100% - 90px);
+        max-width: 320px;
+    }  
+    .nav-links .contact a{
+        position: static;
+        display: block;
+        background-color: #d2ff3a;
+        color: #000000;
+        padding: 12px 35px;
+        border-radius: 50px;
+        font-weight: 700;
+        text-align: center;
+    }
+}
+
+/* End Header Styling */
+
+
+/* Start Styling The Home Section */
+.home-section{
+    position: relative;
+   min-height: calc(100vh - 80px);
+}
+.home-section h2{
+     position: absolute;
+     top: 200px;
+     left: 150px;
+     font-size: 3.5rem;
+     font-weight: 800;
+     color: #ffffff;
+     line-height: 1.2;
+     letter-spacing: -1px;
+     margin-bottom: 15px;
+     width: 430px;
+}
+.home-section h3{
+   position: absolute;
+   top: 350px;
+   left: 150px;
+   width: 450px;
+   color: #bbb;
+   font-size: 1.5rem;
+   line-height: 1.2;
+   margin-bottom: 10px;
+}
+.home-section span{
+    color: #d2ff3a;
+}
+.home-section p{
+  position: absolute;
+  top: 430px;
+  left: 150px;
+  width: 480px;
+  color: #999999;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.some-links{
+    position: absolute;
+    top: 510px;
+    left: 150px;
+}
+.some-links .first{
+     color: #000000;
+    background-color: #d2ff3a;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 15px 25px;
+    transition: 0.5s;
+}
+.some-links .first:hover{
+    background-color: #bceb18;
+}
+.some-links .second{
+    margin-left: 20px;
+    border: 1px solid white;
+    background-color: #000;
+    padding: 15px 25px;
+    border-radius: 50px;
+    color: #fff;
+}
+.some-links .second:hover{
+    border-color: #bceb18;
+    color: #bceb18;
+}
+
+.icons .first-icon{
+    position: absolute;
+    top: 580px;
+    left: 170px;
+    color: #fff;
+    border: 1px solid #483e3e;
+    padding: 10px 12px;
+    border-radius: 50px;
+}
+.icons .first-icon:hover{
+    border-color: #d2ff3a;
+    color: #d2ff3a;
+}
+.icons .second-icon{
+   position: absolute;
+    top: 580px;
+    left: 230px;
+    color: #fff;
+    border: 1px solid #483e3e;
+    padding: 10px 12px;
+    border-radius: 50px;
+}
+.icons .second-icon:hover{
+    border-color: #d2ff3a;
+    color: #d2ff3a;
+}
+
+.personal-image img{
+    position: absolute;
+    right: 300px;
+    top: 120px;
+    width: 400px;
+   border-radius: 50px;
+   transition: all 0.4s ease;
+}
+.personal-image img:hover{
+   transform: scale(1.03);
+   box-shadow: 0 0 40px rgba(210, 255, 58, 0.5), 
+    0 0 80px rgba(210, 255, 58, 0.3),
+    0 0 120px rgba(210, 255, 58, 0.15);
+}
+
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+        .home-section{
+            position: relative;
+             min-height: 1200px;
+             overflow: hidden;
+        }
+        .home-section h2{
+             position: absolute;
+             left: 40px;
+             width: 400px;
+        }
+        .home-section h3{
+           position: absolute;
+           left: 40px;
+        }
+        .home-section p{
+            position: absolute;
+            left: 40px;
+            width: 400px;
+        }
+        .some-links .first{
+         position: absolute;
+         left: -100px;
+         width: 160px;
+        }
+        .some-links .second{
+           position: absolute;
+           left: 60px;
+           width: 140px;
+        }
+        .icons .first-icon{
+            position: absolute;
+            left: 80px;
+        }
+        .icons .second-icon{
+            position: absolute;
+            left: 150px;
+        }
+       .personal-image img{
+        position: absolute;
+        top: 650px;
+        width: 400px;
+        right: 30px;
+        }
+}
+
+/* End Styling The Home Section */
+
+/* Start The Doing Section */
+.do-section{
+    margin-top: 100px;
+    background-color: #121212;
+    height: 600px;
+    position: relative;
+}
+.do-section h2{
+     position: absolute;
+     top: 150px;
+     left: 220px;
+     font-size: 40px;
+     color: #ffffff;
+    }
+.do-section .short{
+   position: absolute;
+   left: 220px;
+   top: 210px;
+   color: #a0a0a0;
+}
+.do-content{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 300px;
+    gap: 10px;
+   margin-top: 30px;
+}
+.do-container{
+    border: 1px solid #242424;
+    padding: 20px 10px;
+    background-color: #121212;
+    border-radius: 16px;
+    padding: 30px 24px;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.do-container:hover{
+    border-color: #bceb18;
+}
+.do-container i{
+   color: #bceb18;
+   padding-bottom: 10px;
+   font-size: 25px
+}
+.do-container h3{
+   color: #ffffff;
+      padding-bottom: 10px;
+}
+.do-container p{
+   color: #a0a0a0;
+   max-width: 230px;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .do-section{
+        position: relative;
+        height: 1200px;
+    }
+    .do-section h2{
+         position: absolute;
+         left: 30px;
+    }
+    .do-section .short{
+         position: absolute;
+         left: 30px;
+    }
+
+    .do-container{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        width: 90%;
+        margin-left: 30px;
+    }
+    .do-content{
+         display: grid;
+         grid-template-columns: repeat(1, 1fr);
+        
+    }
+    .do-container h3{
+        font-size: 25px;
+    }
+    .do-container p{
+       font-size: 17px;
+       max-width: 650px;
+    }
+}
+
+/* End The Doing Section */
+
+/* Start Styling The About Section */
+.About-section{
+    background-color: #000000;
+    height: 700px;
+    color: #ffffff;
+    position: relative;
+}
+.About-section h2{
+   position: absolute;
+   top: 80px;
+   left: 210px;
+   font-size: 40px;
+}
+.About-Content{
+    position: relative;
+    top: 150px;
+}
+.Main{
+   display: flex;
+   flex-direction: column;
+   padding: 15px;
+   margin-left: 200px;
+}
+.Main h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.Main p{
+    font-size: 18px;
+   width: 650px;
+   line-height: 1.5;
+   color: #999999;
+}
+.features-list{
+   position: absolute;
+   top: 10px;
+   right: 200px;
+}
+.features-list li{
+    border: 1px solid #242424;
+    margin: 20px;
+    width: 400px;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 16px;
+    background-color: #121212;
+    gap: 16px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+    padding: 24px 30px;
+    display: flex;
+    align-items: center;
+}
+.features-list li::before{
+    content: "";
+    width: 10px;
+    height: 10px;
+    background-color: #d2ff3a;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(210, 255, 58, 0.4);
+}
+.features-list li:hover{
+    border-color: #d2ffa3;
+    transform: translateY(-2px);
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .About-section{
+        position: relative;
+        height: 1100px;
+    }
+    .About-section h2{
+        position: absolute;
+        left: 30px;
+    }
+    .About-Content{
+        position: relative;
+        right: 180px;
+    }
+    .Main p{
+        width: 438px;
+    }
+    .features-list{
+        position: relative;
+        left: 180px;
+    }
+}
+
+/* End Styling The About Section */
+
+/* Start Styling The Skills Section */
+.skills-section{
+    height: 1000px;
+    background-color: #121212;
+    position: relative;
+}
+.skills-section h2{
+   position: absolute;
+   top: 150px;
+   left: 200px;
+   font-size: 40px;
+   color: #fff;
+}
+.skills-section p{
+   position: absolute;
+   top: 210px;
+   left: 200px;
+   color: #a0a0a0;
+   font-size: 1.1rem;
+}
+.skills-content{
+    padding-top: 300px;
+    padding-left: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.some-content{
+    padding: 10px;
+    margin: 10px;
+    position: relative;
+    right: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+.some-content h3{
+    color: #bceb18;
+    font-size: 20px;
+    padding-left: 30px;
+    margin-bottom: 10px;
+}
+.one{
+  padding: 15px 10px;
+  border: 1px solid #483e3e;
+  margin: 10px;
+  background-color: #121212;
+  border-radius:25px;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.one:hover{
+    transform: translateY(-2px);
+    border-color: #bceb18;
+}
+.one i{
+    color: #bceb18;
+    padding: 10px;
+}
+.one span{
+   color: #fff;
+}
+
+.Four{
+    position: absolute;
+    left: 190px;
+    width: 400px;
+    top: 600px;
+}
+.Five{
+    position: absolute;
+    right: 470px;
+    top: 600px;
+    width: 400px;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .skills-section{
+    position: relative;
+    height:  2000px;
+    }
+.skills-section h2{
+   position: absolute;
+   left: 30px;
+   }
+.skills-section p{
+  position: absolute;
+   left: 30px;
+   }
+   .skills-content{
+     
+     display: grid;
+     grid-template-columns: repeat(1, 1fr);
+     position: relative;
+     right: 200px;
+   }
+   .one{
+    width: 400px;
+    }
+    
+   .Four{
+    margin-top: 590px;
+   }
+   .Five{
+    padding-top: 800px;
+    position: absolute;
+    left: 200px;
+   }
+}  
+
+/* End Styling The Skills Section */
+
+/* Start Styling The Projects Section */
+.project-section{
+    background-color: #000000;
+    height: 1080px;
+    width: 1500px;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+     position: relative;
+}
+.project-section h2{
+   position: absolute;
+   color: #FFF;
+   top: 150px;
+   left: 200px;
+   font-size: 35px;
+}
+.project-section .description{
+  position: absolute;
+   top: 200px;
+   left: 200px;
+   width: 750px;
+   font-size: 18px;
+   color: #a0a0a0;
+}
+.pizza{
+    height: 300px;
+}
+.project-content{
+   display: flex;
+   position: absolute;
+   top: 300px;
+   left: 180px;
+}
+.edu{
+    height: 300px;
+}
+.home{
+    height: 300px;
+}
+.some-projects{
+   border: 1px solid #242424;
+  border-radius: 16px;
+  background-color: #121212;
+  overflow: hidden;
+   margin: 15px;
+   height: 640px;
+  transition: 0.5s;
+}
+.some-projects:hover{
+    transform: translateY(-3px);
+      border-color: #d2ff3a;
+}
+.some-projects h3{
+  color: #ddd;
+  padding: 15px;
+  font-size: 20px;
+}
+.some-projects p{
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+   width: 350px;
+   padding-left: 20px;
+}
+.some-projects img{
+    width: 350px;
+    border-radius: 12px;
+}
+.project-tags{
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.project-tags .tag{
+    color: #a0a0a0;
+    border: 1px solid #2a2a2a;
+    border-radius: 20px;
+    padding: 6px 14px;
+    background-color: #1a1a1a;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+.project-links{
+    position: relative;
+}
+.project-links .live{
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    color: #bceb18;
+    border: 1px solid #d2ff3a;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    flex: 1;  
+}
+.project-links .code{
+    position: absolute;
+    top: 70px;
+    left: 150px;
+     border: 1px solid #d2ff3a;
+    padding: 8px 15px;
+    border-radius: 20px;
+     color: #bceb18;
+   font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    flex: 1;
+}
+.project-links .last{
+    position: absolute;
+    top: 120px;
+}
+.project-links a:hover{
+    background-color: #d2ff3a;
+    color: #000000;
+}
+.project-tags .with{
+    position: relative;
+    top: 50px;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .project-section{
+       position: relative;
+       width: 100%;
+       max-width: 500px;
+       margin: 0 auto;
+       height: auto;
+       /* overflow: hidden; */
+    }
+    .project-section h2{
+      position: absolute;
+      left: 30px;
+      top: 50px;
+      width: 300px;
+    } 
+    .project-section .description{
+       position: absolute;
+      left: 30px;
+      top: 100px;
+      width: 500px;
+    }
+    .project-content{
+        position: relative;
+        top: 170px;
+        left: 30px;
+        display: flex;
+        flex-direction: column;
+    }
+    .some-projects{
+      display: flex;
+      flex-direction: column;
+      width: 400px;
+      
+    }
+    .some-projects img{
+        width: 100%;
+    }
+}
+
+/* End Styling The Projects Section */
+
+/* Start Styling The Development Section */
+.develop-section{
+  height: 600px;
+  background-color: #121212;
+  font-family: system-ui, -apple-system, sans-serif;
+  position: relative;
+}
+.develop-section h2{
+   position: absolute;
+   top: 130px;
+   left: 150px;
+   font-size: 50px;
+   color: #FFF;
+}
+.develop-section .Para{
+  position: absolute;
+   top: 200px;
+   left: 150px;
+   font-size: 17px;
+   color: #a0a0a0;
+}
+
+.develop-container{
+    display: flex; 
+    position: relative;
+    top: 270px;
+    padding-left: 150px;
+    gap: 15px;
+}
+.Steps{
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    border: 1px solid #242424;
+    padding: 8px 14px;
+    height: 200px;
+    background-color: #121212;
+    border-radius: 16px;
+     transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.Steps:hover{
+    border-color: #bceb18;
+}
+.Steps h4{
+    font-size: 0.9rem;
+    font-weight: 700;
+   color: #d2ff3a;
+   margin-bottom: 15px;
+   padding-top: 10px;
+}
+.Steps h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+   color: #fff;
+   margin-bottom: 10px;
+}
+.Steps p{
+    color: #a0a0a0;
+    width: 185px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .develop-section{
+    margin-top: 250px;
+    height: 1350px;
+    width: 478px;
+    position: relative; 
+}
+.develop-section h2{
+  position: absolute;
+  left: 40px;
+  font-size: 1.8rem;
+}
+.develop-section .Para{
+  position: absolute;
+  left: 40px;
+  top: 180px;
+}
+.develop-container{
+    display: flex;
+    flex-direction: column;
+}
+.Steps{
+    position: relative;
+    right: 130px;
+    width: 420px;
+    height: 160px;
+    margin: 8px;
+    background-color: #1a1a1a;
+}
+.Steps p{
+    padding-top: 10px;
+    width: 410px;
+}
+}
+
+/* End Styling The Development Section */
+
+/* Start Styling The Exploring Section */
+.Exp-section{
+    background-color: #000000;
+    height: 550px;
+    position: relative;
+     font-family: system-ui, -apple-system, sans-serif;
+}
+.Exp-section h2{
+ color: #ddd;
+  position: absolute;
+  font-size: 45px; 
+  top: 150px;
+  left: 150px;
+}
+.Exp-section .Text{
+  color: #ddd;
+  position: absolute;
+  top: 210px;
+  left: 150px;
+  color: #a0a0a0;
+}
+.The-Content{
+    position: relative;
+    top: 300px;
+    padding-left: 180px;
+}
+.The-Content .pill{
+    padding: 12px 24px;
+    border: 1px solid #d2ff3a;
+    border-radius: 30px;
+    margin: 5px;
+    color: #ffffff;
+    background-color: #121212;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.The-Content .pill:hover{
+    background-color: #d2ff3a;
+    color: #000000;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .Exp-section{
+        height: 500px;
+        position: relative;
+    }
+    .Exp-section h2{
+       position: absolute;
+       left: 30px;
+       top: 100px;
+       font-size: 35px;
+    }
+    .Exp-section .Text{
+        position: absolute;
+        left: 35px;
+        top: 150px;
+    }
+    .The-Content{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        position: relative;
+        right: 150px;
+        top: 220px;
+        width: 400px;
+    }
+    .The-Content .pill{
+        width: 200px;
+    }
+}
+
+/* End Styling The Exploring Section */
+
+/* Start Styling The Why Section */
+.work-section{
+    background-color: #121212;
+    font-family: system-ui, -apple-system, sans-serif;
+    height: 600px;
+    position: relative;
+}
+.work-section h2{
+    position: absolute;
+    top: 150px;
+    left: 200px;
+    color: #FFF;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+.work-content{
+   display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    width: 1150px;
+}
+.work-wrap{
+  position: relative;
+  top: 240px;
+   margin-left: 200px;
+   width: 270px;
+    border: 1px solid #242424;
+    background-color: #1a1a1a;
+    border-radius: 16px;
+    padding: 35px 30px;
+    transition: border-color 0.3s ease, transform 0.3s ease;;
+}
+.work-wrap i{
+  color: #d2ff3a;                    /* Signature lime-green icons */
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    display: block;
+}
+.work-wrap h3{
+   color: #ffffff;
+   font-size: 1.25rem;
+   margin-bottom: 12px;
+   font-weight: 700;
+}
+.work-wrap p{
+  color: #a0a0a0;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.work-wrap:hover{
+    border-color: #d2ff3a;
+    transform: translateY(-4px);
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+ .work-section{
+    height: 980px;
+    position: relative;
+ }   
+ .work-section h2{
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    font-size: 2rem;
+    margin-left: 0;
+    margin-bottom: 24px;
+ }
+ .work-content{
+    display: flex;
+     flex-direction: column;
+    position: relative;
+    right: 160px;
+   bottom:70px;
+    gap: 16px;
+    width: 420px;
+}
+ .work-wrap{
+   width: 100%;
+   box-sizing: border-box;
+   padding: 24px 20px;
+ }
+}
+
+/* End Styling The Why Section */
+.contact-section{
+    height: 1000px;
+    background-color: #121212;
+    border: 1px solid #242424;
+    border-radius: 24px;
+    padding: 60px 50px;
+    margin: 60px 50px;
+    box-sizing: border-box;
+    position: relative;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+.contact-section h2{
+   position: absolute;
+   color: #FFF;
+   left: 200px;
+   top: 150px;
+   font-size: 3rem;
+   width: 500px;
+}
+.contact-section .about{
+    color: #a0a0a0;
+    position: absolute;
+    top: 260px;
+    left: 200px;
+    font-size: 1.2;
+    width: 480px;
+    line-height: 1.4;
+}
+.contact-ways{
+    position: relative;
+    top: 335px;
+    padding-left: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.contact-ways a{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+.contact-ways a i{
+    color: #d2ffa3;
+    font-size: 1.2rem;
+}
+.contact-ways a span{
+    color: #fff;
+    font-size: 1rem;
+}
+.contact-ways a span:hover{
+    color: #d2ff3a;
+}
+
+.second-part{
+    position: relative;
+    bottom: 80px;
+    left: 720px;
+    width: 550px;   
+}
+.second-part form{
+    display: flex;
+    flex-direction: column;
+}
+form label{
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.second-part input[type="text"],
+.second-part input[type="email"],
+.second-part textarea{
+    background-color: #000000;
+    border: 1px solid #242424;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    color: #FFF;
+}
+.second-part input:focus,
+.second-part textarea:focus {
+    outline: none;
+    border-color: #d2ff3a;
+    box-shadow: 0 0 5px rgba(210, 255, 58, 0.3);
+}
+
+.second-part textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+.second-part button[type="submit"]{
+    background-color: #d2ff3a;
+    color: #000000;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: opacity 0.5s ease, transform 0.2s ease;
+    align-self: flex-start;
+}
+
+.second-part button[type="submit"]:hover{
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .contact-section{
+        position: relative;
+        max-width: 430px;
+        right: 25px;
+    }
+    .contact-section h2{
+        position: absolute;
+        top: 50px;
+        left: 30px;
+        font-size: 1.8rem;
+        width: 350px;
+    }
+    .contact-section .about{
+        position: absolute;
+        left: 30px;
+        top: 130px;
+        width: 350px;
+    }
+    .contact-ways a{
+        position: relative;
+        right: 220px;
+        bottom: 180px;
+    }
+    .second-part{
+        position: relative;
+        left: -10px;
+        top: 200px;
+        width: 400px;
+    }
+    .second-part input[type="text"],
+    .second-part input[type="email"],
+    .second-part textarea{
+    width: 350px;
+    }
+}
+
+
+/* Start Styline The Contact Section */
+
+/* Start Styling The Footer Section */
+.last-section{
+    height: 300px;
+    background-color: #000;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #fff;
+    position: relative;
+    display: flex;
+}
+.last-section h4{
+    position: absolute;
+    left: 150px;
+    top: 150px;
+    font-size: 20px;
+}
+.last-section .next-para{
+     position: absolute;
+    left: 150px;
+    top: 180px;
+    color: #a0a0a0;
+}
+.last-section .copyright{
+    position: absolute;
+    left: 150px;
+    top: 230px;
+    color: #a0a0a0;
+}
+.mid-cont{
+    display: flex;
+    position: absolute;
+    left: 700px;
+    top: 170px;
+}
+.mid-cont ul{
+    display: flex;
+}
+.mid-cont ul li a{
+    color: #a0a0a0;
+     padding: 10px;
+}
+.mid-cont ul li a:hover{
+    color: #FFF;
+}
+
+.right-cont{
+    position: absolute;
+    right: 200px;
+    top: 170px;
+}
+.right-cont a{
+    color: #a0a0a0;
+    padding: 5px;
+    font-size: 1.2rem;
+}
+.right-cont a:hover{
+    color: #d2ff3a;
+}
+.btn{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    border: none;
+    width: 45px;
+    height: 45px;
+    background-color: #d2ff3a;
+    color: #000000;
+    border-radius: 50%;
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(210, 255, 58, 0.3);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.btn:hover i {
+    transform: scale(1.2);
+}
+.btn:hover{
+    transform: translateY(-7px);
+    opacity: 0.9;
+}
+
+/* To Make This Section Responsive For Mobile */
+@media (max-width: 767px) {
+    .last-section{
+      height: 200px;  
+    }
+    .left-cont{
+       position: relative; 
+    }
+    .left-cont h4{
+       position: absolute;
+       left: 20px;
+       top: 110px;
+       width: 200px;
+    }
+    .left-cont .next-para{
+        position: absolute;
+       left: 20px;
+       top: 150px;
+       width: 400px;
+    }
+    .left-cont .copyright{
+       width: 400px;
+       position: absolute;
+       left: 20px;
+       top: 310px;
+    }
+     .mid-cont{
+        position: relative;
+        left: 15px;
+        top: 210px;
+     }
+     .right-cont{
+         position: absolute;
+         left: 20px;
+         top: 260px;
+     }   
+}
+
+/* End Styling The Footer Section */
